@@ -1,0 +1,7 @@
+id,name,programme,percentage,cgpa,skills
+S001,Aarav Sharma,B.Tech CSE,82.5,8.6,Python; FastAPI; SQL; Git; Docker
+S002,Meera Nair,B.Tech CSE,74.0,7.8,Py; PostgreSQL; HTML5; CSS3; JS
+S003,Rohan Verma,B.Tech ECE,68.5,7.1,C++; Embedded C; Python3; Git/GitHub
+S004,Ananya Iyer,MCA,86.0,9.0,Python; Machine Learning; Pandas; SQL; REST API; Docker
+S005,Kabir Patel,B.Sc IT,61.0,6.4,HTML; CSS; JavaScript
+S006,Divya Menon,B.Tech IT,79.0,8.2,Java; Spring Boot; SQL; Git; RESTful APIs

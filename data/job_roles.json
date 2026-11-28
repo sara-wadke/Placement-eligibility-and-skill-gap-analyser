@@ -1,0 +1,49 @@
+{
+  "roles": [
+    {
+      "role_id": "R001",
+      "title": "Backend Python Engineer",
+      "min_percentage": 70.0,
+      "min_cgpa": 7.0,
+      "min_skill_match": 75.0,
+      "allowed_programmes": ["B.Tech CSE", "B.Tech IT", "MCA"],
+      "required_skills": ["Python", "Fast API", "PostgreSQL", "Git", "Docker"]
+    },
+    {
+      "role_id": "R002",
+      "title": "Junior Data Analyst",
+      "min_percentage": 65.0,
+      "min_cgpa": 6.8,
+      "min_skill_match": 60.0,
+      "allowed_programmes": [],
+      "required_skills": ["Python", "SQL", "Pandas", "Machine Learning"]
+    },
+    {
+      "role_id": "R003",
+      "title": "Frontend Web Developer",
+      "min_percentage": 60.0,
+      "min_cgpa": 6.5,
+      "min_skill_match": 66.0,
+      "allowed_programmes": [],
+      "required_skills": ["HTML", "CSS", "JavaScript", "Git"]
+    }
+  ],
+  "skill_categories": {
+    "Programming": {
+      "Python": ["FastAPI", "Pandas", "Machine Learning"],
+      "Web": {
+        "Frontend": ["HTML", "CSS", "JavaScript"],
+        "Backend": "REST APIs"
+      },
+      "Systems": ["C++"]
+    },
+    "Databases": {
+      "Relational": ["SQL", "PostgreSQL"]
+    },
+    "Tooling": {
+      "Version Control": "Git",
+      "Containers": ["Docker"]
+    },
+    "Empty Experimental Track": {}
+  }
+}
